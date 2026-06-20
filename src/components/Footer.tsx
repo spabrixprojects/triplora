@@ -93,10 +93,7 @@ const Footer = () => {
           <div className="text-white/40 text-sm font-light">
             © {new Date().getFullYear()} Triplora Experiences. All rights reserved.
           </div>
-          <div className="flex gap-8 text-sm font-light text-white/40">
-            <a href="#" className="hover:text-white transition-colors">Privacy Policy</a>
-            <a href="#" className="hover:text-white transition-colors">Terms of Service</a>
-          </div>
+       
         </div>
 
       </div>
